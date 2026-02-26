@@ -48,20 +48,47 @@
   },
   "build": {
     "appId": "com.ai-doc-editor.app",
-    "productName": "AI文档编辑器",
+    "productName": "AI Writer",
+    "copyright": "Copyright © 2026 chinaling1",
     "directories": {
       "output": "release"
     },
     "files": [
-      "dist/**/*"
+      "dist/**/*",
+      "node_modules/**/*",
+      "package.json"
     ],
     "win": {
-      "target": "nsis",
-      "icon": "resources/icon.ico"
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "resources/icon.ico",
+      "artifactName": "AIWriter-${version}-Setup.exe",
+      "extraResources": [
+        {
+          "from": "resources",
+          "to": "resources",
+          "filter": ["**/*"]
+        }
+      ]
     },
     "mac": {
       "target": "dmg",
       "icon": "resources/icon.icns"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "AI Writer",
+      "uninstallDisplayName": "AI Writer",
+      "displayLanguageSelector": false,
+      "installerLanguages": ["zh_CN", "en"]
     }
   }
 }
