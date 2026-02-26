@@ -198,10 +198,10 @@ Contributions are welcome! Please follow these steps:
 ## 📝 License / 许可证
 
 ### English
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE_EN.md](LICENSE_EN.md) and [LICENSE_CN.md](LICENSE_CN.md) files for details.
 
 ### 中文
-本项目根据 MIT 许可证授权 - 详情请参阅 [LICENSE](LICENSE) 文件。
+本项目根据 MIT 许可证授权 - 详情请参阅 [LICENSE_EN.md](LICENSE_EN.md) 和 [LICENSE_CN.md](LICENSE_CN.md) 文件。
 
 ---
 
@@ -224,12 +224,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ### English
 If you have any questions or suggestions, please open an issue on GitHub or contact us at:
 
-- GitHub Issues: [https://github.com/your-username/ai_writer/issues](https://github.com/your-username/ai_writer/issues)
+- GitHub Issues: [https://github.com/chinaling1/AI_writer/issues](https://github.com/chinaling1/AI_writer/issues)
 
 ### 中文
 如果您有任何问题或建议，请在 GitHub 上提交 issue 或通过以下方式联系我们：
 
-- GitHub Issues: [https://github.com/your-username/ai_writer/issues](https://github.com/your-username/ai_writer/issues)
+- GitHub Issues: [https://github.com/chinaling1/AI_writer/issues](https://github.com/chinaling1/AI_writer/issues)
 
 ---
 
