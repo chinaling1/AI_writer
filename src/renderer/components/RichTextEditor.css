@@ -1,0 +1,140 @@
+.rich-text-editor-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.rich-text-editor {
+  flex: 1;
+  padding: 20px 40px;
+  font-size: 14px;
+  line-height: 1.8;
+  font-family: 'SimSun', serif;
+  overflow-y: auto;
+  outline: none;
+  min-height: 300px;
+}
+
+.rich-text-editor:empty::before {
+  content: attr(data-placeholder);
+  color: var(--text-tertiary, #999);
+  pointer-events: none;
+}
+
+.rich-text-editor:focus {
+  outline: none;
+}
+
+.rich-text-editor h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 16px 0 12px;
+  line-height: 1.4;
+}
+
+.rich-text-editor h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 14px 0 10px;
+  line-height: 1.4;
+}
+
+.rich-text-editor h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 12px 0 8px;
+  line-height: 1.4;
+}
+
+.rich-text-editor h4 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 10px 0 6px;
+  line-height: 1.4;
+}
+
+.rich-text-editor p {
+  margin: 8px 0;
+  text-align: justify;
+}
+
+.rich-text-editor ul,
+.rich-text-editor ol {
+  padding-left: 24px;
+  margin: 8px 0;
+}
+
+.rich-text-editor li {
+  margin: 4px 0;
+}
+
+.rich-text-editor blockquote {
+  border-left: 4px solid var(--primary-color, #6366f1);
+  padding-left: 16px;
+  margin: 12px 0;
+  color: var(--text-secondary, #666);
+  font-style: italic;
+}
+
+.rich-text-editor pre {
+  background: var(--background-secondary, #f5f5f5);
+  padding: 12px 16px;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-family: 'Consolas', 'Monaco', monospace;
+  font-size: 13px;
+  margin: 12px 0;
+}
+
+.rich-text-editor code {
+  background: var(--background-secondary, #f5f5f5);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Consolas', 'Monaco', monospace;
+  font-size: 13px;
+}
+
+.rich-text-editor a {
+  color: var(--primary-color, #6366f1);
+  text-decoration: none;
+}
+
+.rich-text-editor a:hover {
+  text-decoration: underline;
+}
+
+.rich-text-editor table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 12px 0;
+}
+
+.rich-text-editor th,
+.rich-text-editor td {
+  border: 1px solid var(--border, #e0e0e0);
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.rich-text-editor th {
+  background: var(--background-secondary, #f5f5f5);
+  font-weight: 600;
+}
+
+.rich-text-editor img {
+  max-width: 100%;
+  height: auto;
+  margin: 12px 0;
+  border-radius: 6px;
+}
+
+.rich-text-editor hr {
+  border: none;
+  border-top: 1px solid var(--border, #e0e0e0);
+  margin: 20px 0;
+}
+
+.rich-text-editor ::selection {
+  background: rgba(99, 102, 241, 0.2);
+}
