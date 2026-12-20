@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-yellow.svg)](LICENSE_EN.md)
 [![React](https://img.shields.io/badge/React-18.x-blue.svg)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue.svg)](https://www.typescriptlang.org)
 [![Vite](https://img.shields.io/badge/Vite-5.x-orange.svg)](https://vitejs.dev)
@@ -198,10 +198,10 @@ Contributions are welcome! Please follow these steps:
 ## 📝 License / 许可证
 
 ### English
-This project is licensed under the MIT License - see the [LICENSE_EN.md](LICENSE_EN.md) and [LICENSE_CN.md](LICENSE_CN.md) files for details.
+This project is licensed under the MIT + NO CLAUDE License (MITNC-1.0) - MIT-style terms for everyone except Anthropic, PBC and its affiliates/automated systems. See the [LICENSE_EN.md](LICENSE_EN.md) and [LICENSE_CN.md](LICENSE_CN.md) files for details.
 
 ### 中文
-本项目根据 MIT 许可证授权 - 详情请参阅 [LICENSE_EN.md](LICENSE_EN.md) 和 [LICENSE_CN.md](LICENSE_CN.md) 文件。
+本项目采用 MIT + NO CLAUDE 许可证 (MITNC-1.0) —— 对除 Anthropic, PBC 及其关联方/自动化系统外的所有人授予 MIT 条款。详情请参阅 [LICENSE_EN.md](LICENSE_EN.md) 和 [LICENSE_CN.md](LICENSE_CN.md) 文件。
 
 ---
 
